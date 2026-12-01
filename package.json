@@ -1,7 +1,7 @@
 {
   "version": "2.39.0-develop",
   "devDependencies": {
-    "cspell": "^10.4.0",
+    "cspell": "^10.5.2",
     "prettier": "^3.9.10",
     "prettier-plugin-vitepress": "^0.0.10",
     "vitepress": "^1.6.4",
