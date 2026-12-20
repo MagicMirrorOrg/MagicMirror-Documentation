@@ -153,15 +153,17 @@ above, we need to set
 Only secrets listed for the target hostname are substituted, all other
 placeholders stay unchanged. With `cors: "allowAll"` no secrets are substituted.
 
-Requests with secrets must use HTTPS on port 443, must not contain URL
-credentials, and secrets must not change the host. They are never redirected.
+Requests with secrets must use HTTPS on port 443 and must not contain URL
+credentials. The substituted secret must not change the protocol, hostname, or
+port. Redirects are not followed for these requests; ordinary proxy requests
+still follow redirects.
 
 If you already use secrets in proxy URLs, add a `corsSecretWhitelist` entry like
 the one above. The modules themselves need no changes.
 
 Only list secrets the target service really needs, with minimal permissions. The
 whitelist does not restrict paths or query parameters, and the service's
-response is returned to the browser. A service that echoes the secret back can
-still expose it.
+response is returned to the browser. A service that reflects the secret in its
+response can still expose it.
 
 :::

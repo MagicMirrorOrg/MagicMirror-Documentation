@@ -163,6 +163,9 @@ controlled by settings inside the `config/config.js` file by interface and ip:
 - If MagicMirror² is behind a reverse proxy, add the proxy's IP address to
   `trustedProxies`. This must be the address of the proxy as seen from the
   MagicMirror² server. Do not set this for direct connections.
+- Add the URL you use in your browser to `allowedOrigins` if a proxy or
+  container changes the visible URL. If the proxy changes the `Host` header sent
+  to MagicMirror², also add that upstream URL.
 
 Sample Configuration below
 [and link to full configuration options](/configuration/introduction)
@@ -173,6 +176,7 @@ const config = {
 	port: 8080,		// default
 	ipWhitelist: ["127.0.0.1", "::ffff:127.0.0.1", "::1", "::ffff:172.17.0.1"], // default -- need to add your IP here
   trustedProxies: [],	// add your reverse proxy address here when applicable
+  allowedOrigins: ["https://magicmirror.example.com"],	// only if this is the browser URL
 	...
 };
 ```
