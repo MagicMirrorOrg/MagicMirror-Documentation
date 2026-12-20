@@ -70,9 +70,9 @@ Rendered HTML:
 
 ```html
 <ul>
-  <li>item 1</li>
-  <li>item 2</li>
-  <li>item 3</li>
+	<li>item 1</li>
+	<li>item 2</li>
+	<li>item 3</li>
 </ul>
 ```
 
@@ -99,7 +99,7 @@ You can add your own filters by accessing the Nunjucks environment via
 
 ```js
 this.nunjucksEnvironment().addFilter("space", function (str) {
-  return str.split("").join(" ");
+	return str.split("").join(" ");
 });
 ```
 

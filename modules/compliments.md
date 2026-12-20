@@ -220,21 +220,21 @@ them ("morning", "afternoon", "evening", "snow", "rain", etc.).
 
 ```json
 {
-  "anytime": ["Hey there sexy!"],
-  "morning": [
-    "Good morning, sunshine!",
-    "Who needs coffee when you have your smile?",
-    "Go get 'em, Tiger!"
-  ],
-  "afternoon": [
-    "Hitting your stride!",
-    "You are making a difference!",
-    "You're more fun than bubble wrap!"
-  ],
-  "evening": [
-    "You made someone smile today, I know it.",
-    "You are making a difference.",
-    "The day was better for your efforts."
-  ]
+	"anytime": ["Hey there sexy!"],
+	"morning": [
+		"Good morning, sunshine!",
+		"Who needs coffee when you have your smile?",
+		"Go get 'em, Tiger!"
+	],
+	"afternoon": [
+		"Hitting your stride!",
+		"You are making a difference!",
+		"You're more fun than bubble wrap!"
+	],
+	"evening": [
+		"You made someone smile today, I know it.",
+		"You are making a difference.",
+		"The day was better for your efforts."
+	]
 }
 ```
