@@ -172,12 +172,12 @@ Sample Configuration below
 
 ```js
 const config = {
-	address: "0.0.0.0",	// default is "localhost"
-	port: 8080,		// default
+	address: "0.0.0.0", // default is "localhost"
+	port: 8080, // default
 	ipWhitelist: ["127.0.0.1", "::ffff:127.0.0.1", "::1", "::ffff:172.17.0.1"], // default -- need to add your IP here
-  trustedProxies: [],	// add your reverse proxy address here when applicable
-  allowedOrigins: ["https://magicmirror.example.com"],	// only if this is the browser URL
-	...
+	trustedProxies: [], // add your reverse proxy address here when applicable
+	allowedOrigins: ["https://magicmirror.example.com"], // only if this is the browser URL
+	// ... rest of config
 };
 ```
 

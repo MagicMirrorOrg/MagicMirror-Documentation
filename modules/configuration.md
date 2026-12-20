@@ -21,28 +21,28 @@ see [configuration](/configuration/introduction) for more information.
 
 ```js
 const config = {
-  modules: [
-    {
-      module: "clock",
-      position: "top_left",
-    },
-    {
-      module: "compliments",
-      position: "lower_third",
-    },
-    {
-      module: "weather",
-      position: "top_right",
-      classes: "myclass1 myclass2",
-      config: {
-        weatherProvider: "openweathermap",
-        type: "current",
-        location: "New York",
-        locationID: "5128581", //ID from http://bulk.openweathermap.org/sample/city.list.json.gz; unzip the gz file and find your city
-        apiKey: "YOUR_OPENWEATHER_API_KEY",
-      },
-    },
-  ],
+	modules: [
+		{
+			module: "clock",
+			position: "top_left",
+		},
+		{
+			module: "compliments",
+			position: "lower_third",
+		},
+		{
+			module: "weather",
+			position: "top_right",
+			classes: "myclass1 myclass2",
+			config: {
+				weatherProvider: "openweathermap",
+				type: "current",
+				location: "New York",
+				locationID: "5128581", //ID from http://bulk.openweathermap.org/sample/city.list.json.gz; unzip the gz file and find your city
+				apiKey: "YOUR_OPENWEATHER_API_KEY",
+			},
+		},
+	],
 };
 ```
 

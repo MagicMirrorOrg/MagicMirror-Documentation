@@ -34,9 +34,9 @@ import NodeHelper from "node_helper";
 import Log from "logger";
 
 export default class extends NodeHelper {
-  start() {
-    Log.log(`Starting ${this.name}`);
-  }
+	start() {
+		Log.log(`Starting ${this.name}`);
+	}
 }
 ```
 

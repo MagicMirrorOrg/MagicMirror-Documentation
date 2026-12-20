@@ -48,45 +48,45 @@ In its most simple form, the weather provider must implement the following:
 const HTTPFetcher = require("#http_fetcher");
 
 class YourProvider {
-  constructor(config) {
-    this.config = config;
-    this.locationName = null;
-    this.fetcher = null;
-    this.onDataCallback = null;
-    this.onErrorCallback = null;
-  }
+	constructor(config) {
+		this.config = config;
+		this.locationName = null;
+		this.fetcher = null;
+		this.onDataCallback = null;
+		this.onErrorCallback = null;
+	}
 
-  setCallbacks(onData, onError) {
-    this.onDataCallback = onData;
-    this.onErrorCallback = onError;
-  }
+	setCallbacks(onData, onError) {
+		this.onDataCallback = onData;
+		this.onErrorCallback = onError;
+	}
 
-  initialize() {
-    this.fetcher = new HTTPFetcher({
-      url: "https://your.api/endpoint",
-      reloadInterval: this.config.updateInterval,
-      logContext: "weatherprovider.yourprovider",
-    });
+	initialize() {
+		this.fetcher = new HTTPFetcher({
+			url: "https://your.api/endpoint",
+			reloadInterval: this.config.updateInterval,
+			logContext: "weatherprovider.yourprovider",
+		});
 
-    this.fetcher.on("response", async (response) => {
-      const data = await response.json();
-      this.onDataCallback(this.parseWeather(data));
-    });
+		this.fetcher.on("response", async (response) => {
+			const data = await response.json();
+			this.onDataCallback(this.parseWeather(data));
+		});
 
-    this.fetcher.on("error", (errorInfo) => this.onErrorCallback(errorInfo));
-  }
+		this.fetcher.on("error", (errorInfo) => this.onErrorCallback(errorInfo));
+	}
 
-  start() {
-    this.fetcher?.startPeriodicFetch();
-  }
+	start() {
+		this.fetcher?.startPeriodicFetch();
+	}
 
-  stop() {
-    this.fetcher?.clearTimer();
-  }
+	stop() {
+		this.fetcher?.clearTimer();
+	}
 
-  parseWeather(data) {
-    return { temperature: data.temp };
-  }
+	parseWeather(data) {
+		return { temperature: data.temp };
+	}
 }
 
 module.exports = YourProvider;

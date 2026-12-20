@@ -143,23 +143,23 @@ first. The default order is shown below:
 
 ```css
 .weather .weather-forecast {
-  --weather-forecast-day-order: 1;
-  --weather-forecast-icon-order: 2;
-  --weather-forecast-min-temp-order: 3;
-  --weather-forecast-max-temp-order: 4;
-  --weather-forecast-uv-index-order: 5;
-  --weather-forecast-precipitation-amount-order: 6;
-  --weather-forecast-precipitation-prob-order: 7;
+	--weather-forecast-day-order: 1;
+	--weather-forecast-icon-order: 2;
+	--weather-forecast-min-temp-order: 3;
+	--weather-forecast-max-temp-order: 4;
+	--weather-forecast-uv-index-order: 5;
+	--weather-forecast-precipitation-amount-order: 6;
+	--weather-forecast-precipitation-prob-order: 7;
 }
 
 .weather .weather-hourly {
-  --weather-hourly-time-order: 1;
-  --weather-hourly-icon-order: 2;
-  --weather-hourly-temperature-order: 3;
-  --weather-hourly-uv-index-order: 4;
-  --weather-hourly-humidity-order: 5;
-  --weather-hourly-precipitation-amount-order: 6;
-  --weather-hourly-precipitation-prob-order: 7;
+	--weather-hourly-time-order: 1;
+	--weather-hourly-icon-order: 2;
+	--weather-hourly-temperature-order: 3;
+	--weather-hourly-uv-index-order: 4;
+	--weather-hourly-humidity-order: 5;
+	--weather-hourly-precipitation-amount-order: 6;
+	--weather-hourly-precipitation-prob-order: 7;
 }
 ```
 

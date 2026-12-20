@@ -1,0 +1,14 @@
+{
+  "plugins": ["prettier-plugin-vitepress"],
+  "proseWrap": "always",
+  "singleQuote": false,
+  "semi": true,
+  "overrides": [
+    {
+      "files": "*.md",
+      "options": {
+        "useTabs": true
+      }
+    }
+  ]
+}
