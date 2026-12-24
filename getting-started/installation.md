@@ -189,7 +189,7 @@ the server.
 
 You can start MagicMirror² in client mode by manually running the following
 command with the MagicMirror directory:
-`node clientonly --address 192.168.1.5 --port 8080`
+`node clientonly/index.mjs --address 192.168.1.5 --port 8080`
 
 ### X11
 
