@@ -174,20 +174,14 @@ into Google Calendar.
 
 ## Manually fetching calendar
 
-The calendar automatically updates every so or so interval (specified in the
-config). It is possible to manually fetch updates from the calendar through
-socket notifications.
-
-The calendar subscribes to socket notification `FETCH_CALENDAR` and expects a
-payload containing the _url_ to the calendar in which to update.
-
-Socket notifications can be accessed through `this.io` from any MagicMirror
-`node_helper`. _(See example)_
+The calendar updates automatically in the interval set by `fetchInterval`. Other
+modules can also request an update by sending the `FETCH_CALENDAR` notification
+with the _url_ of the calendar as payload. The url must match the one in the
+calendar configuration.
 
 ```js
-this.io.of("calendar").emit("FETCH_CALENDAR", { url: "http://url.to.cal" });
+this.sendNotification("FETCH_CALENDAR", { url: "http://url.to.cal" });
 ```
 
-It is even possible to access the socket notifications from outside of
-MagicMirror. An example can be seen and implemented in @oenstrom s
-[MMM-mycroft-bridge](https://github.com/oenstrom/MMM-mycroft-bridge).
+If you use more than one instance of the calendar module, the instances which
+don't have this url show an error.
