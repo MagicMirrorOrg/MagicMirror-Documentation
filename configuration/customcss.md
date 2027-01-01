@@ -27,7 +27,7 @@ achieved in the custom css, this makes the sunny weather icon yellow:
 
 ```css
 .wi-day-sunny {
-  color: #ffff00;
+	color: #ffff00;
 }
 ```
 

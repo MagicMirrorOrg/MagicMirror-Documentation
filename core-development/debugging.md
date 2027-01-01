@@ -45,13 +45,13 @@ property:
 
 ```js
 const config = {
-  watchTargets: [
-    "config/config.js",
-    "config/custom.css",
-    "modules/MMM-MyModule/MMM-MyModule.js",
-    "modules/MMM-MyModule/node_helper.js",
-  ],
-  // ... rest of config
+	watchTargets: [
+		"config/config.js",
+		"config/custom.css",
+		"modules/MMM-MyModule/MMM-MyModule.js",
+		"modules/MMM-MyModule/node_helper.js",
+	],
+	// ... rest of config
 };
 ```
 
@@ -98,9 +98,9 @@ in the _config/config.js_ file by adding `"DEBUG"` to the `logLevel` key:
 
 ```js
 const config = {
-  // ...
-  logLevel: ["INFO", "LOG", "WARN", "ERROR", "DEBUG"], // Add "DEBUG" for even more logging
-  // ...
+	// ...
+	logLevel: ["INFO", "LOG", "WARN", "ERROR", "DEBUG"], // Add "DEBUG" for even more logging
+	// ...
 };
 ```
 

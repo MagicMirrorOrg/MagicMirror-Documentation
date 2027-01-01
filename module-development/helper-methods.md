@@ -79,9 +79,9 @@ Of course, you can combine all of the above filters:
 
 ```js
 let modules = MM.getModules()
-  .withClass("classname1")
-  .exceptWithClass("classname2")
-  .exceptModule(aModule);
+	.withClass("classname1")
+	.exceptWithClass("classname2")
+	.exceptModule(aModule);
 ```
 
 #### `.enumerate(callback)`
@@ -93,7 +93,7 @@ If you want to perform an action on all selected modules, you can use the
 
 ```js
 MM.getModules().enumerate(function (module) {
-  Log.log(module.name);
+	Log.log(module.name);
 });
 ```
 
@@ -102,18 +102,18 @@ something like:
 
 ```js
 Module.register("modulename", {
-  //...
-  notificationReceived: function (notification, payload, sender) {
-    if (notification === "DOM_OBJECTS_CREATED") {
-      MM.getModules()
-        .exceptModule(this)
-        .enumerate(function (module) {
-          module.hide(1000, function () {
-            //Module hidden.
-          });
-        });
-    }
-  },
-  //...
+	//...
+	notificationReceived: function (notification, payload, sender) {
+		if (notification === "DOM_OBJECTS_CREATED") {
+			MM.getModules()
+				.exceptModule(this)
+				.enumerate(function (module) {
+					module.hide(1000, function () {
+						//Module hidden.
+					});
+				});
+		}
+	},
+	//...
 });
 ```

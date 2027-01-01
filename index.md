@@ -6,26 +6,26 @@ layout: doc
 ![MagicMirror²: The open source modular smart mirror platform. ](/header.png)
 
 <p style="display: flex; gap: 10px;justify-content: center">
-  <a href="https://choosealicense.com/licenses/mit">
-    <img
-      src="https://img.shields.io/badge/license-MIT-blue.svg"
-      alt="License"
-    />
-  </a>
-  <img
-    src="https://img.shields.io/github/actions/workflow/status/magicmirrororg/magicmirror/automated-tests.yaml"
-    alt="GitHub Actions"
-  />
-  <img
-    src="https://img.shields.io/github/check-runs/magicmirrororg/magicmirror/master"
-    alt="Build Status"
-  />
-  <a href="https://github.com/MagicMirrorOrg/MagicMirror">
-    <img
-      src="https://img.shields.io/github/stars/magicmirrororg/magicmirror?style=social"
-      alt="GitHub stars"
-    />
-  </a>
+	<a href="https://choosealicense.com/licenses/mit">
+		<img
+			src="https://img.shields.io/badge/license-MIT-blue.svg"
+			alt="License"
+		/>
+	</a>
+	<img
+		src="https://img.shields.io/github/actions/workflow/status/magicmirrororg/magicmirror/automated-tests.yaml"
+		alt="GitHub Actions"
+	/>
+	<img
+		src="https://img.shields.io/github/check-runs/magicmirrororg/magicmirror/master"
+		alt="Build Status"
+	/>
+	<a href="https://github.com/MagicMirrorOrg/MagicMirror">
+		<img
+			src="https://img.shields.io/github/stars/magicmirrororg/magicmirror?style=social"
+			alt="GitHub stars"
+		/>
+	</a>
 </p>
 
 [**MagicMirror²**](https://magicmirror.builders/) is an open source modular
@@ -50,20 +50,20 @@ where others share their builds and setups. Have questions or ideas?
 [Join the forum](https://forum.magicmirror.builders/).
 
 <p style="display: flex; gap: 10px;justify-content: center">
-  <a
-    href="https://forum.magicmirror.builders/topic/728/magicmirror-is-voted-number-1-in-the-magpi-top-50"
-  >
-    <img
-      class="dark-only"
-      src="https://magicmirror.builders/img/magpi-best-watermark.png"
-      width="150"
-      alt="MagPi Top 50"
-    />
-    <img
-      class="light-only"
-      src="https://magicmirror.builders/img/magpi-best-watermark-custom.png"
-      width="150"
-      alt="MagPi Top 50"
-    />
-  </a>
+	<a
+		href="https://forum.magicmirror.builders/topic/728/magicmirror-is-voted-number-1-in-the-magpi-top-50"
+	>
+		<img
+			class="dark-only"
+			src="https://magicmirror.builders/img/magpi-best-watermark.png"
+			width="150"
+			alt="MagPi Top 50"
+		/>
+		<img
+			class="light-only"
+			src="https://magicmirror.builders/img/magpi-best-watermark-custom.png"
+			width="150"
+			alt="MagPi Top 50"
+		/>
+	</a>
 </p>

@@ -163,17 +163,21 @@ controlled by settings inside the `config/config.js` file by interface and ip:
 - If MagicMirror² is behind a reverse proxy, add the proxy's IP address to
   `trustedProxies`. This must be the address of the proxy as seen from the
   MagicMirror² server. Do not set this for direct connections.
+- Add the URL you use in your browser to `allowedOrigins` if a proxy or
+  container changes the visible URL. If the proxy changes the `Host` header sent
+  to MagicMirror², also add that upstream URL.
 
 Sample Configuration below
 [and link to full configuration options](/configuration/introduction)
 
 ```js
 const config = {
-	address: "0.0.0.0",	// default is "localhost"
-	port: 8080,		// default
+	address: "0.0.0.0", // default is "localhost"
+	port: 8080, // default
 	ipWhitelist: ["127.0.0.1", "::ffff:127.0.0.1", "::1", "::ffff:172.17.0.1"], // default -- need to add your IP here
-  trustedProxies: [],	// add your reverse proxy address here when applicable
-	...
+	trustedProxies: [], // add your reverse proxy address here when applicable
+	allowedOrigins: ["https://magicmirror.example.com"], // only if this is the browser URL
+	// ... rest of config
 };
 ```
 
@@ -185,7 +189,7 @@ the server.
 
 You can start MagicMirror² in client mode by manually running the following
 command with the MagicMirror directory:
-`node clientonly --address 192.168.1.5 --port 8080`
+`node clientonly/index.mjs --address 192.168.1.5 --port 8080`
 
 ### X11
 
