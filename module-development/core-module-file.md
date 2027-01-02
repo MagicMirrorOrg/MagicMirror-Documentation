@@ -653,6 +653,9 @@ follows:
      (the first defined core translation file).
 - 5. The key (identifier) of the translation.
 
+In steps 1 and 2, a regional language without its own translation file uses the
+file of its base language. For example, `fr-ca` uses `fr`.
+
 When adding translations to your module, it's a good idea to see if an
 appropriate translation is already available in the
 [core translation files](https://github.com/MagicMirrorOrg/MagicMirror/tree/master/translations).
